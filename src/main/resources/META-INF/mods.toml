@@ -1,0 +1,10 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="vibevisual"
+version="1.0.0"
+displayName="VibeVisual"
+description='''iOS/macOS Style Visual UI for Minecraft 1.16.5.'''
+authors="VibeDev"
